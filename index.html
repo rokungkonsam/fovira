@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fovira - Cashback on everything you buy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f6fbf8;
+      color: #12261c;
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 24px;
+      background: #ffffff;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+    }
+    .logo { font-size: 1.5rem; font-weight: 800; color: #0fa968; letter-spacing: 0.5px; }
+    nav a { color: #2d4a3b; text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
+    .hero {
+      text-align: center;
+      padding: 80px 24px 60px;
+      background: linear-gradient(180deg, #e3f7ec 0%, #f6fbf8 100%);
+    }
+    .hero h1 { font-size: 2.6rem; margin-bottom: 14px; }
+    .hero h1 span { color: #0fa968; }
+    .hero p { color: #48655a; max-width: 540px; margin: 0 auto 28px; }
+    .btn {
+      display: inline-block;
+      background: #0fa968;
+      color: #ffffff;
+      padding: 13px 30px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    h2.section-title { text-align: center; margin: 50px 0 24px; font-size: 1.7rem; }
+    .steps, .stores {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      max-width: 940px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .card {
+      background: #ffffff;
+      padding: 24px;
+      border-radius: 16px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .card .num {
+      width: 38px; height: 38px;
+      line-height: 38px;
+      border-radius: 50%;
+      background: #0fa968;
+      color: #fff;
+      font-weight: 800;
+      margin: 0 auto 12px;
+    }
+    .card h3 { margin-bottom: 6px; }
+    .card p { color: #48655a; font-size: 0.95rem; }
+    .store-card { font-weight: 700; padding: 22px; }
+    .store-card small { display: block; color: #0fa968; font-weight: 600; margin-top: 4px; }
+    .signup {
+      max-width: 520px;
+      margin: 60px auto;
+      padding: 32px 24px;
+      background: #0fa968;
+      color: #fff;
+      border-radius: 20px;
+      text-align: center;
+    }
+    .signup h2 { margin-bottom: 8px; }
+    .signup p { margin-bottom: 18px; opacity: 0.95; }
+    .signup input {
+      padding: 12px 16px;
+      border: none;
+      border-radius: 999px;
+      width: 70%;
+      max-width: 260px;
+      margin-bottom: 10px;
+    }
+    .signup button {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 999px;
+      background: #12261c;
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    footer { text-align: center; padding: 28px; color: #6b8579; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">FOVIRA</div>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#stores">Stores</a>
+      <a href="#join">Join</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Get <span>cashback</span> on everything you buy</h1>
+    <p>Shop at your favourite stores through Fovira and earn real money back on every order.</p>
+    <a class="btn" href="#join">Start earning</a>
+  </section>
+
+  <h2 class="section-title" id="how">How it works</h2>
+  <section class="steps">
+    <div class="card">
+      <div class="num">1</div>
+      <h3>Sign up free</h3>
+      <p>Create your Fovira account in under a minute.</p>
+    </div>
+    <div class="card">
+      <div class="num">2</div>
+      <h3>Shop as usual</h3>
+      <p>Pick a store from Fovira and buy what you need.</p>
+    </div>
+    <div class="card">
+      <div class="num">3</div>
+      <h3>Get cashback</h3>
+      <p>Watch your cashback grow and withdraw it anytime.</p>
+    </div>
+  </section>
+
+  <h2 class="section-title" id="stores">Popular stores</h2>
+  <section class="stores">
+    <div class="card store-card">Fashion<small>Up to 8% back</small></div>
+    <div class="card store-card">Electronics<small>Up to 5% back</small></div>
+    <div class="card store-card">Groceries<small>Up to 4% back</small></div>
+    <div class="card store-card">Travel<small>Up to 6% back</small></div>
+  </section>
+
+  <section class="signup" id="join">
+    <h2>Join Fovira today</h2>
+    <p>Enter your email and we will keep you updated.</p>
+    <input type="email" placeholder="Your email address"><br>
+    <button type="button">Notify me</button>
+  </section>
+
+  <footer>
+    &copy; 2026 Fovira. All rights reserved.
+  </footer>
+</body>
+</html>
